@@ -1,7 +1,7 @@
 # Configuration for Remote Activity Monitoring System
 
 # REPLACE THIS with your own Discord Webhook URL
-WEBHOOK_URL = "https://discord.com/api/webhooks/1495520082200100918/G_ztdw5xsKrEaAZhyu15Kzz7gKNDsiy98j3NAGKD8JqBP_fc6wsvs3AO1NwKOQi2PTkt"
+WEBHOOK_URL = ""
 
 # Intervals (seconds)
 KEYLOG_INTERVAL = 30
